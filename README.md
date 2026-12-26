@@ -53,23 +53,13 @@ The [24-line parts register](Mark1-Register.xlsx) lists quantities, sourcing not
 | --- | --- | --- |
 | ![Drive unit](Photos/Mark1-12-views/White/Mark1-10-Drive-unit.png) | ![Fastening detail](Photos/Mark1-12-views/White/Mark1-09-Fastening-detail.png) | ![Wheel detail](Photos/Mark1-12-views/White/Mark1-12-Wheel-detail.png) |
 
-## Edit or regenerate in Autodesk Fusion
+## Edit in Autodesk Fusion
 
 Open [Mark1.f3d](Mark1.f3d) for the native parts and design history. The local archive starts without the seven-row configuration table.
 
-1. Put [Mark1.py](Mark1.py) and [Mark1.manifest](Mark1.manifest) together in a folder named `Mark1`.
-2. In Fusion, open **Scripts and Add-Ins**, add the script folder with the supplied archive active. The script uses Fusion's Python API.
-3. Choose the `ACTION` setting at the top of the script according to the task, then run **Mark1**.
-
-| Setting | Behaviour |
-| --- | --- |
-| `AUTO` (default) | Adds configurations to the active unconfigured Mark 1 archive. Otherwise builds a new design. |
-| `TABLE` | Adds only the configuration rows to the unconfigured project archive. |
-| `BUILD` | Creates a new design using the dimensions in `master()` and writes local exports beside the script. |
-
 Return the slider to zero travel before changing `E_H`. Enter the absolute distance from the axle to the sensor mounting line. The three sample positions are design checks, not mechanical limits.
 
-A fresh build generates native CAD, STEP files, meshes, views and a check log. The PDF and spreadsheet describe the original build and stay unchanged when you edit the model. In the parameter names, `P_` means published, `D_` means derived and `E_` means estimated or proposed.
+The PDF and spreadsheet describe the original build and stay unchanged when you edit the model. In the parameter names, `P_` means published, `D_` means derived and `E_` means estimated or proposed.
 
 ## Gallery
 
