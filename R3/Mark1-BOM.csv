@@ -1,0 +1,30 @@
+﻿ID,Item,Kit qty,8 only,16 only,Use,Material,Source,Fit and assembly notes
+F01,Drive tray with snap rails,1,1,1,Common,Black PLA+,Print,Use the revised tray with F03L and F03R. Check the motor pocket and latch fit before assembly.
+F02,Spine guide bridge,1,1,1,Common,Red PLA+,Print,34.50 mm channel width. Check travel and retention before running.
+F03L,Left snap cap with two integral M3 holders,1,1,1,Common,Red PLA+,Print,"Two posts per cap: 3.0 mm high, Ø5.6 outside, Ø3.3 through. No separate holders to buy or print."
+F03R,Right snap cap with two integral M3 holders,1,1,1,Common,Red PLA+,Print,"Two posts per cap: 3.0 mm high, Ø5.6 outside, Ø3.3 through. No separate holders to buy or print."
+S01,Sliding spine and release tab,1,1,1,Common,Black PETG,Print,112 × 34 mm. Recessed rails and integral push latch accept either sensor carrier.
+W01,D-shaft wheel hub,2,2,2,Common,Black PLA,Print or buy,Use the shared STL twice. Omit the hubs if buying complete wheels.
+W03,Treaded tyre,2,2,2,Common,Red rubber,Buy,One per hub. Complete wheel envelope Ø30 × 20 mm. Included with some wheels.
+M01 + W02,N20 gearmotor and output shaft,2,2,2,Common,Steel / brass / polymer,Buy,"6 V, 600 rpm reference; Ø3 mm D shaft. Verify can and pilot against purchased motors."
+H03a,"M3 shim, 0.5 mm thick",4,4,4,Common,Satin steel,Buy / shim,"One above each post, Ø5.6 outside, Ø3.3 bore. Do not reuse the 3.5 mm spacers."
+H03b,M3 hex nut,4,4,4,Common,Satin steel,Buy,One under each cap pad. Check tool access and thread engagement.
+H04,M3 × 10 low socket screw,4,4,4,Common,Satin steel,Buy,From above the PCB through the shim and integral post. Verify engagement on your board.
+B01,Blueprint 01 controller board,1,1,1,Common,Black FR-4 and hardware,Buy,60 × 50 mm board with fitted hardware. Hole spacing 52 × 42 mm; underside at 27 mm nominal.
+B02,"Nano module, Type-C",1,1,1,Common,Blue PCB / metal shell,Buy,"Verify module length, headers, port position and cable clearance."
+B03,TB6612FNG breakout,1,1,1,Common,"Red PCB, pin headers",Buy,Driver module with pins. Check socket and breakout dimensions.
+C01,Motor lead pair,2,2,2,Common,Insulated copper,Make / buy,One pair per motor. Allow slack to lift the snap caps with the controller.
+P01,Removable 2S battery,1,1,1,Common,7.4 V LiPo,Buy separately,Example envelope 32 × 21 × 13 mm. Confirm actual pack size and connector.
+P02,Battery release strap,1,1,1,Common,Hook and loop,Buy / trim,8 mm strap. Release before changing spine position.
+C02,Battery lead pair,1,1,1,Common,Insulated copper,Make / buy,"Check polarity, wire length and strain relief."
+S02,ARC-8 quick-change saddle,1,1,0,ARC-8,Red PLA+,Print,Red slide-on saddle. Check pin and ear alignment. Leave the sensor bolted to this carrier.
+A01,ARC-8 sensor array,1,1,0,ARC-8,Black FR-4 / optics,Buy,Mounting pitch 87.75 mm. The model places eight optical faces 5 mm above the track.
+H01,M2 × 6 low-head screw,2,2,0,ARC-8,Satin steel,Buy,For the ARC-8 ears. Install from underneath.
+H02,M2 hex nut,2,2,0,ARC-8,Satin steel,Buy,For H01. One nut per screw.
+C03,ARC-8 10-way harness,1,1,0,ARC-8,Insulated copper / plugs,Make / buy,ARC-8 only. Confirm cable travel and pinout before assembly.
+S16,ARC-16 quick-change fork,1,0,1,ARC-16,Red PLA+,Print,Carrier matches the 16 × 9 mm hole pattern. Verify the estimated 3 mm rear edge offset on your PCB.
+A16,ARC-16 sensor array,1,0,1,ARC-16,Black FR-4 / optics,Buy,"Manual: 106.16 × 56.8 mm, 3.12 mm stack. The 16 optical faces are 5 mm above the track."
+H16,M2 × 6 low-head screw,2,0,2,ARC-16,Satin steel,Buy,For ARC-16. Use the rear pair of holes; install from underneath.
+N16,M2 hex nut,2,0,2,ARC-16,Satin steel,Buy,For H16. One nut per screw.
+C16,ARC-16 8-way harness,1,0,1,ARC-16,Wire / plug,Make / buy,"Wiring requirement, not modeled. Check E, S3–S0, SIG, GND and 5 V; not a direct ARC-8 connection."
+K01,Optional skid,1,1,1,Optional,Black PETG,Print if needed,"Optional third contact, not required by the mount. Check the running height with the actual tyres."
